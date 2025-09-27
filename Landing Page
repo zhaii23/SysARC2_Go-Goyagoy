@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Go-Goyagoy Dental Care</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #FFF0F5; /* Light Pink */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #F8BBD0; /* Header Pink */
+      padding: 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 3rem 2rem;
+      background-color: #FFE4EC;
+      gap: 2rem; /* Added for better spacing */
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+      color: #C2185B; /* Dark Pink */
+      margin: 0 0 1rem 0;
+    }
+
+    .hero-text p {
+      margin: 1rem 0;
+      font-size: 1rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.3s ease; /* Smooth hover effect */
+      margin-right: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .btn-primary {
+      background-color: #C2185B;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: #AD1457;
+    }
+
+    .btn-secondary {
+      background-color: #F8BBD0;
+      color: #C2185B;
+    }
+
+    .btn-secondary:hover {
+      background-color: #F48FB1;
+    }
+
+    .hero-img {
+      flex: 1;
+      text-align: right; /* Align image to right on larger screens */
+    }
+
+    .hero-img img {
+      border-radius: 12px;
+      max-width: 100%; /* Responsive: scales to container */
+      height: auto;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    }
+
+    .features {
+      text-align: center;
+      padding: 2rem;
+      background-color: #FFF0F5;
+    }
+
+    .features h2 {
+      color: #E91E63;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    .features-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap; /* Allows wrapping on small screens */
+      gap: 1rem;
+    }
+
+    .features .item {
+      flex: 1;
+      min-width: 250px; /* Prevents squishing on mobile */
+      max-width: 30%;
+      padding: 1rem;
+      color: #333;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      margin-bottom: 1rem;
+    }
+
+    .features h3 {
+      color: #C2185B;
+      margin: 0.5rem 0 1rem 0; /* Adjusted margin since icon is removed */
+    }
+
+    footer {
+      background-color: #F06292;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    /* Media Queries for Responsiveness */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        padding: 2rem 1rem;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2rem;
+      }
+
+      .hero-img {
+        text-align: center;
+      }
+
+      .features-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .features .item {
+        max-width: 100%;
+      }
+
+      header {
+        font-size: 1.2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-text h1 {
+        font-size: 1.8rem;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Go-Goyagoy Dental Care
+  </header>
+
+  <main> <!-- Added semantic <main> for better accessibility -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Your Smile is Our Priority</h1>
+        <p>Modern dental care with a personal touch. Book your appointment today and experience the difference.</p>
+        <a href="#booking" class="btn-primary">Book Appointment</a> <!-- Made buttons links for functionality -->
+        <a href="#about" class="btn-secondary">Learn More</a>
+      </div>
+      <div class="hero-img">
+        <!-- Replace with a real image URL, e.g., from Unsplash: https://source.unsplash.com/400x300/?dental -->
+        <img src="https://via.placeholder.com/400x300/FFE4EC/C2185B?text=Dental+Care" alt="Smiling patient receiving dental care at Go-Goyagoy clinic" style="max-width:400px;">
+      </div>
+    </section>
+
+    <section class="features" id="about"> <!-- Added ID for linking -->
+      <h2>Why Choose Go-Goyagoy?</h2>
+      <div class="features-container">
+        <div class="item">
+          <h3>Easy Booking</h3>
+          <p>Schedule your appointment online 24/7. Your booking is confirmed instantly.</p>
+        </div>
+        <div class="item">
+          <h3>Safe & Secure</h3>
+          <p>Your health and privacy are our top priorities with the latest safety protocols.</p>
+        </div>
+        <div class="item">
+          <h3>Expert Care</h3>
+          <p>Our experienced dentists provide personalized treatment plans for every patient.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 Go-Goyagoy Dental Care. All rights reserved. | <a href="#contact" style="color: #FFF0F5; text-decoration: underline;">Contact Us</a></p>
+  </footer>
+</body>
+</html>
